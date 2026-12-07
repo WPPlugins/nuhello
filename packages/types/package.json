@@ -1,0 +1,30 @@
+{
+  "name": "@plugins/types",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./request": "./src/request.interfaces.ts",
+    "./chatbot": "./src/chatbot.interfaces.ts",
+    "./brand-health": "./src/brand-health.interfaces.ts",
+    "./brand-health.enums": "./src/brand-health.enums.ts",
+    "./voc": "./src/voc.interfaces.ts",
+    "./voc.enums": "./src/voc.enums.ts",
+    "./reports": "./src/reports.interfaces.ts",
+    "./reports.enums": "./src/reports.enums.ts",
+    "./home-analytics": "./src/home-analytics.interfaces.ts",
+    "./ticket": "./src/ticket.interfaces.ts",
+    "./ticket.enums": "./src/ticket.enums.ts",
+    "./inbox": "./src/inbox.interfaces.ts",
+    "./inbox.enums": "./src/inbox.enums.ts",
+    "./monetization": "./src/monetization.interfaces.ts",
+    "./monetization.enums": "./src/monetization.enums.ts",
+    "./auth": "./src/auth.interfaces.ts",
+    "./ai-chat": "./src/ai-chat.interfaces.ts",
+    "./ai-chat.enums": "./src/ai-chat.enums.ts",
+    "./connect": "./src/connect.constants.ts",
+    "./store-access": "./src/store-access.interfaces.ts",
+    "./store-access.enums": "./src/store-access.enums.ts",
+    "./setup.enums": "./src/setup.enums.ts"
+  }
+}

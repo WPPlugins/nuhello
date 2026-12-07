@@ -1,0 +1,20 @@
+{
+  "name": "@plugins/api-client",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./axios": "./src/axios.ts",
+    "./apis": "./src/apis.ts",
+    "./query-client": "./src/query-client.ts",
+    "./config": "./src/client-config.ts",
+    "./session-refresh": "./src/session-refresh.ts"
+  },
+  "dependencies": {
+    "@plugins/types": "*",
+    "axios": "^1.20.0"
+  },
+  "peerDependencies": {
+    "@tanstack/react-query": "^5.99.0"
+  }
+}

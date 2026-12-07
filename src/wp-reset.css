@@ -1,0 +1,99 @@
+.nh-root,
+.nh-root :where(*, *::before, *::after) {
+  box-sizing: border-box;
+  border-width: 0;
+  border-style: solid;
+  border-color: var(--color-hair);
+}
+
+.nh-root :where(h1, h2, h3, h4, h5, h6, p, figure, blockquote, dl, dd) {
+  margin: 0;
+  padding: 0;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+  color: inherit;
+}
+
+.nh-root :where(ul, ol, menu) {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nh-root :where(a) {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+/* WordPress admin ships unlayered focus styles (blue #3858E9 box-shadow and
+   border) on selectors we cannot outrank from a scoped stylesheet. These two
+   rules are the only place this codebase uses !important: they are scoped to
+   .nh-root and touch focus decoration only. */
+.nh-root :focus {
+  border-color: var(--color-hair) !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+.nh-root :focus-visible {
+  outline-width: 2px !important;
+  outline-style: solid !important;
+  outline-color: var(--color-brand-600) !important;
+  outline-offset: 2px !important;
+  box-shadow: none !important;
+}
+
+.nh-root :where(button, input, select, optgroup, textarea) {
+  margin: 0;
+  padding: 0;
+  min-height: 0;
+  max-width: none;
+  font: inherit;
+  line-height: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+  background: transparent;
+  background-color: transparent;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.nh-root :where(button) {
+  cursor: pointer;
+  text-transform: none;
+}
+
+.nh-root :where(input, textarea)::placeholder {
+  color: var(--color-faint);
+  opacity: 1;
+}
+
+.nh-root :where(input[type='search']) {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.nh-root :where(svg, img) {
+  display: block;
+  max-width: 100%;
+}
+
+.nh-root :where(b, strong) {
+  font-weight: inherit;
+}
+
+.nh-root :where(small) {
+  font-size: inherit;
+}
+
+.nh-root :where(hr) {
+  height: 0;
+  margin: 0;
+  border-top-width: 1px;
+  color: inherit;
+}
+
+.nh-root :where(time) {
+  font-variant-numeric: inherit;
+}

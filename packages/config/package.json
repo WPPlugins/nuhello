@@ -1,0 +1,16 @@
+{
+  "name": "@plugins/config",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./tsconfig.base.json": "./tsconfig.base.json",
+    "./theme.css": "./theme.css",
+    "./prettier": "./prettier.config.js"
+  },
+  "files": [
+    "tsconfig.base.json",
+    "theme.css",
+    "prettier.config.js"
+  ]
+}

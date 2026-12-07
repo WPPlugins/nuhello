@@ -1,0 +1,9 @@
+@layer theme;
+
+@import 'tailwindcss/theme.css' layer(theme);
+@import '@plugins/config/theme.css' layer(theme);
+@import './wp-reset.css';
+@import 'tailwindcss/utilities.css';
+
+@source "./";
+@source "../../../packages/ui/src";
